@@ -12,7 +12,7 @@
 
 群友查询效果图：
 
-<a href="https://www.mfsgk.com/154.html" rel="nofollow"><img src="https://l.urusai.cc/9D0gI.png" alt="情报局社工库-社工库查档-社工库开盒" border="0" style="width: 380px; max-width: 100%;"></a>
+<a href="https://www.mfsgk.net/154.html" rel="nofollow"><img src="https://l.urusai.cc/9D0gI.png" alt="情报局社工库-社工库查档-社工库开盒" border="0" style="width: 380px; max-width: 100%;"></a>
 
 ## 天眼社工库天玑
 
@@ -34,7 +34,7 @@
 
 暗精灵社工库是一个免费在线社工库查询工具,也是一个老牌Telegram社工库机器人,好用的免费猎魔社工库查询工具。暗精灵社工库收录45亿个人信息泄漏数据，查询最新快递数据，身份证开盒社工库，户口查询社工库、QQ群关系等。下载、安装Telegram之后就可以使用(使用时需要积分)，目前只能通过分享社工库或者充值的方式获取积分。
 
-<a href="https://www.mfsgk.com/18.html" target="_blank"><img src="imgs/暗精灵社工库.png" alt="暗精灵社工库" border="0" style="width:380px;"></a>
+<a href="https://www.mfsgk.net/18.html" target="_blank"><img src="imgs/暗精灵社工库.png" alt="暗精灵社工库" border="0" style="width:380px;"></a>
 
 社工库账号: <a href="https://telegram.me/AJL05_bot?start=7503613403" target="_blank">直达链接</a>，使用方法见[底部](#相关教程)。
 
@@ -86,7 +86,7 @@
 
 繁花社工库是一个最新免费微信社工库查询工具,改社工库支持身份证补齐的社工库机器人，查询免费，查询结果打码，需要积分解锁结果，支持签到和分享获取积分。
 
-<a href="https://www.mfsgk.com" target="_blank"><img src="imgs/fanhua.webp" alt="2026最新查档社工库" border="0" style="width:380px;"></a>
+<a href="https://www.mfsgk.net" target="_blank"><img src="imgs/fanhua.webp" alt="2026最新查档社工库" border="0" style="width:380px;"></a>
 
 社工库账号：[@JieladeSGKBOT2025](https://telegram.me/JieladeSGKBOT2025)。
 
@@ -94,7 +94,7 @@
 
 全球社工库2026智能在线查询系统,星盾社工库支持分享来获取积分，超强的快递地址查询功能，微信绑定查询、微博绑定查询等，数据收录较全，真实性自行验证。
 
-社工库账号：<a href="https://www.mfsgk.com/25.html" target="_blank">@freeTgSgk</a>,使用方法见[视频教程](#相关教程)。。
+社工库账号：<a href="https://www.mfsgk.net/25.html" target="_blank">@freeTgSgk</a>,使用方法见[视频教程](#相关教程)。。
 
 ## 黑盒社工库机器人
 
@@ -112,59 +112,59 @@
 
 狗狗免费社工库一个签到可以免费使用的社工库。
 
-社工库账号：<a href="https://www.mfsgk.com/27.html" target="_blank">狗狗免费社工机器人</a>,使用方法见[底部](#相关教程)。
+社工库账号：<a href="https://www.mfsgk.net/27.html" target="_blank">狗狗免费社工机器人</a>,使用方法见[底部](#相关教程)。
 
 ## Hope社工库机器人
 
 hope社工库是一个微信绑定查询社工库,同时支持QQ绑定查询社工库/抖音开户社工库等数据查询，但感觉数据比较旧，不如暗精灵社工库全面。
 
-社工库账号：<a href="https://www.mfsgk.com/34.html" target="_blank">Hope社工库机器人</a>,使用方法见[底部](#相关教程)。
+社工库账号：<a href="https://www.mfsgk.net/34.html" target="_blank">Hope社工库机器人</a>,使用方法见[底部](#相关教程)。
 
 
 ## X-ray社工库-免费Telegram社工库
 
 免费手机号社工库是指可以查询手机机主信息的社工库,Xray社工库是一个百亿信息的社工库机器人，免费使用哦 免费查询 全网最权威的一个。免费开户信息查询社工库，开房信息查询社工库，开盒社工库。
 
-社工库账号：<a href="https://www.mfsgk.com/36.html" target="_blank">X-ray社工库</a>,使用方法见[底部](#相关教程)。
+社工库账号：<a href="https://www.mfsgk.net/36.html" target="_blank">X-ray社工库</a>,使用方法见[底部](#相关教程)。
 
 ## 哈希社工库
 
-社工库账号：<a href="https://www.mfsgk.com/38.html" target="_blank">哈希社工库</a>，使用教程：<a href="https://www.mfsgk.com/38.html" target="_blank">哈希社工库</a>。
+社工库账号：<a href="https://www.mfsgk.net/38.html" target="_blank">哈希社工库</a>，使用教程：<a href="https://www.mfsgk.net/38.html" target="_blank">哈希社工库</a>。
 
 ## Hello World社工库机器人
 
-社工库账号：<a href="https://www.mfsgk.com/47.html" target="_blank">Hello World社工库机器人</a>，使用教程：<a href="https://www.mfsgk.com/47.html" target="_blank">Hello World社工库机器人</a>。
+社工库账号：<a href="https://www.mfsgk.net/47.html" target="_blank">Hello World社工库机器人</a>，使用教程：<a href="https://www.mfsgk.net/47.html" target="_blank">Hello World社工库机器人</a>。
 
 
 ## 摩乐乐社工库机器人
 
-社工库账号：<a href="https://www.mfsgk.com/49.html" target="_blank">@MoLeLeBot</a>，使用教程：<a href="https://www.mfsgk.com/14.html" target="_blank">摩乐乐社工库机器人</a>。
+社工库账号：<a href="https://www.mfsgk.net/49.html" target="_blank">@MoLeLeBot</a>，使用教程：<a href="https://www.mfsgk.net/14.html" target="_blank">摩乐乐社工库机器人</a>。
 
 ## 叮当猫社工库机器人
 
-社工库账号：<a href="https://www.mfsgk.com/52.html" target="_blank">@DingDangCats_Bot</a>，使用教程：<a href="https://www.mfsgk.com/52.html" target="_blank">叮当猫社工库机器人</a>。
+社工库账号：<a href="https://www.mfsgk.net/52.html" target="_blank">@DingDangCats_Bot</a>，使用教程：<a href="https://www.mfsgk.net/52.html" target="_blank">叮当猫社工库机器人</a>。
 
 
 ## 平安社工库机器人
 
-社工库账号：<a href="https://telegram.me/aisgk111111bot?start=90" target="_blank">@pingansgk_bot</a>，使用教程：<a href="https://www.mfsgk.com/56.html" target="_blank">平安社工库机器人</a>。
+社工库账号：<a href="https://telegram.me/aisgk111111bot?start=90" target="_blank">@pingansgk_bot</a>，使用教程：<a href="https://www.mfsgk.net/56.html" target="_blank">平安社工库机器人</a>。
 
 
 ## 275社工库机器人
 
-社工库账号：<a href="https://telegram.me/LSMCDLXBOT?start=1" target="_blank">275社工库机器人</a>，使用教程：<a href="https://www.mfsgk.com/67.html" target="_blank">275社工库机器人</a>。
+社工库账号：<a href="https://telegram.me/LSMCDLXBOT?start=1" target="_blank">275社工库机器人</a>，使用教程：<a href="https://www.mfsgk.net/67.html" target="_blank">275社工库机器人</a>。
 
 ## 小孩哥社工库机器人
 
 小孩哥社工库可以免费查询用户信息,提供傻瓜式查询服务，社工库数据包含全国电话表数据，全国快递订单数据，QQ绑定数据，数据由智网自动开户籍机器人提供？
 
-<a href="https://www.mfsgk.com/70.html" target="_blank"><img src="imgs/xiaohaige.png" alt="2025最新社工库-小孩哥社工库" border="0" style="width:380px;"></a>
+<a href="https://www.mfsgk.net/70.html" target="_blank"><img src="imgs/xiaohaige.png" alt="2025最新社工库-小孩哥社工库" border="0" style="width:380px;"></a>
 
-社工库账号：<a href="https://www.mfsgk.com/70.html" target="_blank">@小孩哥社工库机器人</a>,使用方法见[底部](#相关教程)。
+社工库账号：<a href="https://www.mfsgk.net/70.html" target="_blank">@小孩哥社工库机器人</a>,使用方法见[底部](#相关教程)。
 
 ## 日月社工库机器人
 
-日月社工库最近更新了社工库账号，社工库账号：<a href="https://www.mfsgk.com/83.html" target="_blank">日月社工库机器人</a>,使用方法见[底部](#相关教程)。
+日月社工库最近更新了社工库账号，社工库账号：<a href="https://www.mfsgk.net/83.html" target="_blank">日月社工库机器人</a>,使用方法见[底部](#相关教程)。
 
 
 ## 无名社工库机器人
@@ -190,5 +190,5 @@ hope社工库是一个微信绑定查询社工库,同时支持QQ绑定查询社�
 
 ## 相关教程
 
-* 社工库视频教程:<a href="https://www.mfsgk.com/264.html" target="_blank">2026最新零基础社工库使用教程</a>
+* 社工库视频教程:<a href="https://www.mfsgk.net/264.html" target="_blank">2027最新零基础社工库使用教程</a>
 
