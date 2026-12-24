@@ -12,7 +12,7 @@
 
 群友查询效果图：
 
-<a href="https://www.mfsgk.net/154.html" rel="nofollow"><img src="https://l.urusai.cc/9D0gI.png" alt="情报局社工库-社工库查档-社工库开盒" border="0" style="width: 380px; max-width: 100%;"></a>
+<a href="https://www.mfsgk.net/2027-telegram-shegongku-qingbaoju-qingbaobu-bot/" rel="nofollow"><img src="https://l.urusai.cc/9D0gI.png" alt="情报局社工库-社工库查档-社工库开盒" border="0" style="width: 380px; max-width: 100%;"></a>
 
 ## 天眼社工库天玑
 
@@ -190,5 +190,5 @@ hope社工库是一个微信绑定查询社工库,同时支持QQ绑定查询社�
 
 ## 相关教程
 
-* 社工库视频教程:<a href="https://www.mfsgk.net/264.html" target="_blank">2027最新零基础社工库使用教程</a>
+* 社工库视频教程:<a href="https://www.mfsgk.net/0-1-start-telegram-shegongku-tutorial/" target="_blank">2027最新零基础社工库使用教程</a>
 
